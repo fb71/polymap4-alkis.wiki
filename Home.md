@@ -1,5 +1,9 @@
 # ALKIS-Recherche für [Polymap4](http://github.com/Polymap4) #
 
+## Oberfläche ##
+
+Die Oberfläche ist **einfach** und **konzentriert** auf den Umgang mit den eigentlichen Daten. Auf der Startseite kann nach der Anmeldung die Suche entweder im **Volltext** oder **Formular** durchgeführt werden, Die Ergebnisse werden sofort als Tabelle angezeigt. Die Details für ein Flurstück werden auf der nächsten Seite angezeigt. Alle Informationen auf einer Seite, die Daten der einzelnen Besitzer können **aufgeklappt** werden. Wenn genügend Platz auf dem Bildschirm ist, dann wird die Detailansicht **neben** der Ergebnistabelle angezeigt. Die Suche bleibt dadurch weiterhin sichtbar und bedienbar! Auf **mobilen Endgeräten** wird, wie gewohnt, jeweils nur eine Seite angezeigt.
+
 ## Volltextsuche ##
 
 Die Volltextsuche wird über das **Suchfeld** oben rechts bedient. Im Volltext-Index werden die Inhalte praktisch aller Felder eines Flurstückes erfasst, inklusive Zahlen. Groß/Kleinschreibung wird nicht unterschieden. Man kann also einfach "lostippen". Wenn ein Wortanfang in der Datenbank gefunden wird, dann werden **Vorschläge für mögliche Vervollständigungen** des angefangen Wortes angezeigt. Zur Auswahl eines Vorschlages können einfach die Cursor-Tasten benutzt werden. Die Auswahl wird mit Enter bestätigt. Danach startet die Suche. Um die Ergebnismenge weiter einzuschränken, kann einfach das nächste Wort eingegeben werden. Auch dieses wird automatisch vervollständigt. Die **Reihenfolge** der Worte ist egal. Die **Anzahl der gefundenen Ergebnisse** wird oben im Titel der Seite angezeigt.
@@ -28,7 +32,7 @@ Es werden nicht mehr als 1000 Ergebnisse einer Suche angezeigt (>=1000). Die Erg
  
 ## Konfiguration ##
 
-### Startparameter ###
+#### Startparameter ####
 
   * -D*org.polymap.alkis.maxResults* (1000): Anzahl der maximal gelieferten Ergebnisse einer Suche
   * -D*org.polymap.alkis.threads* (8): Anzahl der Threads bei der Aktualisierung des Volltextindex
