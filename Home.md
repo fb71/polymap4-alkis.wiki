@@ -8,7 +8,7 @@ Die **Vervollständigung** startet nach ca. 1 Sekunde. Man muss darauf nicht war
 
 Alle Zeichenketten werden in Worte **"zerhackt"**. So wird die Gemeinde "Zahna-Elster" in die Worte "Zahna" und "Elster" gertrennt. Dadurch kann auch einzeln nach "Elster" gesucht werden. Dasselbe trifft auch für Straßennamen und zusammengesetzte Firmen und Nachnamen zu.
 
-### Beispiele für Suchanfragen:###
+#### Beispiele für Suchanfragen:####
 
 Die folgenden Suchanfragen sind möglich:
 
@@ -18,6 +18,14 @@ Die folgenden Suchanfragen sind möglich:
 
 Die erste Suche liefert dabei ein paar Treffer mehr, da "Elster" auch einzeln (ohne Zahna) auftritt. Bei der praktische Bedienung würde man dann die Suche weiter einschränken.
 
+## Suchformular ##
+
+Im Suchformular können Zeichketten getrennt in den **einzelnen Felder** eines Flurstückes gesucht werden. Das Suchformular wird durch den entsprechenden Knopf oben links **eingeblendet**. Da die Suche hier nicht im Volltextindex erfolgt ist die Bedienung nicht ganz so komfortabel. **Groß/Kleinschreibung** muss beachtet werden. Eine automatische Vervollständigung erfolgt nicht. die eingegebene Zeichen kette muss exakt so in den Daten vorhanden sein, dabei werden Wortgrenzen nicht beachtet.
+
+## Suchergebnisse ##
+
+Es werden nicht mehr als 1000 Ergebnisse einer Suche angezeigt (>=1000). Die Ergebnistabelle kann nach Gemarkung und Zähler/Nenner sortiert werden.
+ 
 ## Konfiguration ##
 
 ### Startparameter ###
