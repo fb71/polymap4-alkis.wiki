@@ -4,7 +4,19 @@
 
 Die Volltextsuche wird über das **Suchfeld** oben rechts bedient. Im Volltext-Index werden die Inhalte praktisch aller Felder eines Flurstückes erfasst, inklusive Zahlen. Groß/Kleinschreibung wird nicht unterschieden. Man kann also einfach "lostippen". Wenn ein Wortanfang in der Datenbank gefunden wird, dann werden **Vorschläge für mögliche Vervollständigungen** des angefangen Wortes angezeigt. Zur Auswahl eines Vorschlages können einfach die Cursor-Tasten benutzt werden. Die Auswahl wird mit Enter bestätigt. Danach startet die Suche. Um die Ergebnismenge weiter einzuschränken, kann einfach das nächste Wort eingegeben werden. Auch dieses wird automatisch vervollständigt. Die **Reihenfolge** der Worte ist egal. Die **Anzahl der gefundenen Ergebnisse** wird oben im Titel der Seite angezeigt.
 
+Die **Vervollständigung** startet nach ca. 1 Sekunde. Man muss darauf nicht warten. Wenn man die Schreibweise des Wortes genau kennt, dann kann man die Suche auch **direkt mit Enter starten**. Worte müssen aber **vollständig** geschrieben werden. Teilworte werden nicht gefunden. Wenn man sich bei der Schreibweise nicht sicher ist, dann kann die Vervollständigung zu Hilfe genommmen werden, da hier nur die erlaubten Worte angezeigt werden.
 
+Alle Zeichenketten werden in Worte **"zerhackt"**. So wird die Gemeinde "Zahna-Elster" in die Worte "Zahna" und "Elster" gertrennt. Dadurch kann auch einzeln nach "Elster" gesucht werden. Dasselbe trifft auch für Straßennamen und zusammengesetzte Firmen und Nachnamen zu.
+
+### Beispiele für Suchanfragen:###
+
+Die folgenden Suchanfragen sind möglich:
+
+  * Jana Elster
+  * Jana Zahna Elster
+  * Zahna Elster Jana
+
+Die erste Suche liefert dabei ein paar Treffer mehr, da "Elster" auch einzeln (ohne Zahna) auftritt. Bei der praktische Bedienung würde man dann die Suche weiter einschränken.
 
 ## Konfiguration ##
 
