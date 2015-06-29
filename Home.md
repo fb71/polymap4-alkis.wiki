@@ -1,5 +1,11 @@
 # ALKIS-Recherche für [Polymap4](http://github.com/Polymap4) #
 
+## Volltextsuche ##
+
+Die Volltextsuche wird über das **Suchfeld** oben rechts bedient. Im Volltext-Index werden die Inhalte praktisch aller Felder eines Flurstückes erfasst, inklusive Zahlen. Groß/Kleinschreibung wird nicht unterschieden. Man kann also einfach "lostippen". Wenn ein Wortanfang in der Datenbank gefunden wird, dann werden **Vorschläge für mögliche Vervollständigungen** des angefangen Wortes angezeigt. Zur Auswahl eines Vorschlages können einfach die Cursor-Tasten benutzt werden. Die Auswahl wird mit Enter bestätigt. Danach startet die Suche. Um die Ergebnismenge weiter einzuschränken, kann einfach das nächste Wort eingegeben werden. Auch dieses wird automatisch vervollständigt. Die **Reihenfolge** der Worte ist egal. Die **Anzahl der gefundenen Ergebnisse** wird oben im Titel der Seite angezeigt.
+
+
+
 ## Konfiguration ##
 
 ### Startparameter ###
