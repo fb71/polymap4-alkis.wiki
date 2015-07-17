@@ -12,6 +12,18 @@ Die **Vervollständigung** startet nach ca. 1 Sekunde. Man muss darauf nicht war
 
 Alle Zeichenketten werden in Worte **"zerhackt"**. So wird die Gemeinde "Zahna-Elster" in die Worte "Zahna" und "Elster" gertrennt. Dadurch kann auch einzeln nach "Elster" gesucht werden. Dasselbe trifft auch für Straßennamen und zusammengesetzte Firmen und Nachnamen zu.
 
+Die Suche **nach Zahlen** ist oft mehrdeutig. Folgende Suche:
+
+  * Raßdorf 1
+
+Sucht nicht nur nach "Raßdorf 1" in den Lagehinweisen, sondern auch nach "1" in den Adressen aller Eigentümer! Man kann dieses Problem umgehen, indem man das [Suchformular](#suchformular) verwendet.
+
+Für die Suche nach **Flurstücksnummer** (Zähler, Nenner) kann folgende, spezielle Notation verwendet werden:
+
+  * "Zähler"/"Nenner"
+
+also zum Beispiel: "7/2" - sucht alle Flurstücke mit Zähler 7 und Nenner 2. Überschneidungen der Zahlen in den Adressen werden dadurch vermieden.
+
 #### Beispiele für Suchanfragen:####
 
 Die folgenden Suchanfragen sind möglich:
@@ -24,7 +36,9 @@ Die erste Suche liefert dabei ein paar Treffer mehr, da "Elster" auch einzeln (o
 
 ## Suchformular ##
 
-Im Suchformular können Zeichketten getrennt in den **einzelnen Felder** eines Flurstückes gesucht werden. Das Suchformular wird durch den entsprechenden Knopf oben links **eingeblendet**. Da die Suche hier nicht im Volltextindex erfolgt ist die Bedienung nicht ganz so komfortabel. **Groß/Kleinschreibung** muss beachtet werden. Eine automatische Vervollständigung erfolgt nicht. die eingegebene Zeichen kette muss exakt so in den Daten vorhanden sein, dabei werden Wortgrenzen nicht beachtet.
+Im Suchformular können Zeichketten getrennt in den **einzelnen Felder** eines Flurstückes gesucht werden. Das Suchformular wird durch den entsprechenden Knopf oben links **eingeblendet**. Da die Suche hier nicht im Volltextindex erfolgt ist die Bedienung etwas anders. **Groß/Kleinschreibung** muss beachtet werden. Eine automatische Vervollständigung erfolgt nicht. Die eingegebene Zeichenkette muss **exakt** so in den Daten vorhanden sein.
+
+Im Gegensatz zum Volltext-Suchfeld kann im Suchformular also exakt der Eintrag "Raßdorf 19" in den Lagehinweisen gesucht werden. Es wird auch nur genau das gefunden.
 
 ## Suchergebnisse ##
 
