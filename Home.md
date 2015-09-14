@@ -1,5 +1,7 @@
 # ALKIS-Recherche für [Polymap4](http://github.com/Polymap4) #
 
+Benutzerhandbuch für die ALKIS-Recherche Software.
+
 ## Oberfläche ##
 
 Die Oberfläche ist **einfach** und **konzentriert** auf den Umgang mit den eigentlichen Daten. Auf der Startseite kann nach der Anmeldung die Suche entweder im **Volltext** oder **Formular** durchgeführt werden. Die Ergebnisse werden sofort als Tabelle angezeigt. Die Details für ein Flurstück werden auf der nächsten Seite angezeigt. Alle Informationen auf einer Seite, die Daten der einzelnen Besitzer können **aufgeklappt** werden. Wenn genügend Platz auf dem Bildschirm vorhanden ist, dann wird die Detailansicht **neben** der Ergebnistabelle angezeigt. Die Suche bleibt dadurch weiterhin sichtbar und bedienbar! Auf **mobilen Endgeräten** wird, wie gewohnt, jeweils nur eine Seite angezeigt.
