@@ -1,6 +1,6 @@
 # ALKIS-Recherche für [Polymap4](http://github.com/Polymap4) #
 
-Benutzerhandbuch für die ALKIS-Recherche Software.
+Benutzerhandbuch für die ALKIS-Recherche-Software.
 
 ## Oberfläche ##
 
